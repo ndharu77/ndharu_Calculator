@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Modern + Profile Card</title>
+
+    <!-- Hubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PROFILE CARD -->
+    <div class="profile-card">
+
+        <h2>Profile Mahasiswa</h2>
+
+        <div class="profile-info">
+            <p><span>Nama :</span> Ndharu Angga Qhotama </p>
+            <p><span>NIM :</span> 231011450200 </p>
+            <p><span>Kelas :</span> 05TPLE006</p>
+            <p><span>Ujian :</span> Ujian Pemrograman Web</p>
+            <p><span>Dosen :</span> Fajar Agung Nugroho S.Kom., M.Kom </p>
+        </div>
+    </div>
+
+    <!-- KALKULATOR -->
+    <div class="calculator">
+
+        <div class="title">Kalkulator</div>
+
+        <button class="toggle" onclick="toggleMode()">
+            Light / Dark Mode
+        </button>
+
+        <input type="text" id="display" class="display" readonly>
+
+        <div class="buttons">
+            <button onclick="clearDisplay()" class="clear">C</button>
+            <button onclick="appendValue('/')" class="operator">/</button>
+            <button onclick="appendValue('*')" class="operator">*</button>
+            <button onclick="deleteLast()">⌫</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('-')" class="operator">-</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('+')" class="operator">+</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="calculate()" class="equal">=</button>
+
+            <button onclick="appendValue('0')" style="grid-column: span 2;">
+                0
+            </button>
+
+            <button onclick="appendValue('.')">.</button>
+        </div>
+    </div>
+
+    <!-- Hubungkan JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
